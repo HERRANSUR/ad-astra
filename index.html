@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная — Ad Astra</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231d2d52'/%3E%3Cstop offset='100%25' stop-color='%230d1529'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23bg)' stroke='%23e2b95c' stroke-width='3'/%3E%3Cpath d='M18 18 L32 26 L46 18 L38 32 L46 46 L32 38 L18 46 L26 32 Z' fill='%23e2b95c' opacity='0.85'/%3E%3Cpath d='M32 7 L37 27 L57 32 L37 37 L32 57 L27 37 L7 32 L27 27 Z' fill='%23ffffff'/%3E%3Cpath d='M32 26.5 L37.5 32 L32 37.5 L26.5 32 Z' fill='%236ea8fe'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="has-landscape" data-region="snezhnaya">
+  <input type="checkbox" id="drawer-toggle" class="ui-toggle">
+  <input type="checkbox" id="search-toggle" class="ui-toggle">
+
+  <div class="atmosphere snow" aria-hidden="true">
+    <span class="particle"></span><span class="particle"></span><span class="particle"></span><span class="particle"></span>
+    <span class="particle"></span><span class="particle"></span><span class="particle"></span><span class="particle"></span>
+    <span class="particle"></span><span class="particle"></span><span class="particle"></span><span class="particle"></span>
+  </div>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <svg class="logo-emblem" viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <linearGradient id="astraGold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffe08c"/>
+            <stop offset="100%" stop-color="#c99335"/>
+          </linearGradient>
+        </defs>
+        <!-- РИСУНОК ЛОГО-->
+        <circle cx="24" cy="24" r="21" fill="#131c31" stroke="url(#astraGold)" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="19.4" style="fill: var(--accent, #6ea8fe)" opacity="0.28"/>
+        <circle cx="24" cy="24" r="14.8" fill="none" stroke="#f0cf7b" stroke-width="0.9" stroke-dasharray="2.5 2.5" opacity="0.7"/>
+        
+        <path d="M13.5 13.5 L24 19.5 L34.5 13.5 L28.5 24 L34.5 34.5 L24 28.5 L13.5 34.5 L19.5 24 Z" fill="url(#astraGold)" opacity="0.92"/>
+        <!-- белая звезда -->
+        <path d="M24 4.5 L27.6 20.4 L43.5 24 L27.6 27.6 L24 43.5 L20.4 27.6 L4.5 24 L20.4 20.4 Z" fill="#ffffff" stroke="#f5d98e" stroke-width="0.6" stroke-linejoin="round"/>
+        <!--ЦНТР -->
+        <path d="M24 20.2 L27.8 24 L24 27.8 L20.2 24 Z" style="fill: var(--accent, #6ea8fe)" stroke="#ffffff" stroke-width="0.8"/>
+      </svg>
+      <span class="logo-text">
+        <span class="logo-title">Ad Astra</span>
+        <span class="logo-sub">К звёздам и безднам</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="index.html" class="active">Главная</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="regions.html">Регионы</a>
+      <a href="forum.html">Форум</a>
+      <a href="profile.html">Кабинет</a>
+    </nav>
+
+    <div class="header-actions">
+      <label for="search-toggle" class="icon-btn" title="Быстрый поиск">🔍</label>
+      <button type="button" id="theme-toggle" class="icon-btn" title="Сменить тему">🌙</button>
+      <label for="drawer-toggle" class="icon-btn" title="Сводка и настройки">☰</label>
+    </div>
+  </header>
+
+  <div class="search-modal" id="search-modal">
+    <div class="search-box">
+      <div class="search-input-row">
+        <input type="search" class="pastel-input" placeholder="Поиск персонажа, региона или гайда...">
+        <label for="search-toggle" class="icon-btn">✕</label>
+      </div>
+      <div class="search-hints">
+        <a href="character.html?id=alhaitham">Аль-Хайтам</a>
+        <a href="regions.html">Снежная</a>
+        <a href="region-nodkrai.html">Нод-Край</a>
+        <a href="region-mondstadt.html">Мондштадт</a>
+        <a href="forum.html">Гайды и билды</a>
+      </div>
+    </div>
+  </div>
+
+  <label for="drawer-toggle" class="drawer-overlay"></label>
+  <aside class="side-drawer" id="side-drawer">
+    <div class="drawer-head">
+      <h2>✦ Быстрая сводка</h2>
+      <label for="drawer-toggle" class="icon-btn">✕</label>
+    </div>
+    <nav class="mobile-only-nav">
+      <a href="index.html" class="active">Главная</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="regions.html">Регионы</a>
+      <a href="forum.html">Форум</a>
+      <a href="profile.html">Кабинет</a>
+    </nav>
+    <div class="news-list">
+      <article class="news-item">
+        <span class="news-date">Сейчас в игре</span>
+        <h3>Сюжетная арка Снежной</h3>
+        <p>Доступны новые северные локации, задания легенд и архив записок Фатуи.</p>
+      </article>
+      <article class="news-item">
+        <span class="news-date">Обновление базы</span>
+        <h3>Новые карточки героев</h3>
+        <p>Обновлены материалы возвышения и советы по отрядам для Дендро и Гидро.</p>
+      </article>
+    </div>
+    <div class="drawer-settings"></div>
+  </aside>
+
+  <main class="page-main">
+    <section class="fantasy-card hero-strip">
+      <div class="hero-strip-left">
+        <span class="eyebrow">❄ Текущая глава · Снежная</span>
+        <h1>Путеводитель искателя по Тейвату</h1>
+        <p>Персонажи, актуальные сборки, атлас всех восьми регионов и обсуждения сообщества в одном месте.</p>
+      </div>
+      <div class="hero-strip-actions">
+        <a href="characters.html" class="btn btn-primary">✦ Герои</a>
+        <a href="regions.html" class="btn btn-soft">❄ Регионы</a>
+        <a href="forum.html" class="btn btn-soft">✉ Форум</a>
+      </div>
+    </section>
+
+    <div class="home-layout">
+      <!-- ЛЕВАЯ КОЛОНКА -->
+      <div class="home-main-col">
+        <!-- 1. Новости и обновления (все карточки кликабельные целиком) -->
+        <section class="fantasy-card">
+          <div class="block-header">
+            <h2><span class="ornament">✦</span> Новости и обновления</h2>
+            <a href="forum.html" class="block-more">Все материалы →</a>
+          </div>
+
+          <div class="news-grid">
+            <a href="post.html?id=news-snezhnaya" class="news-card featured">
+              <div class="news-cover">
+                <span class="cover-tag">Главное · Снежная</span>
+                <img src="images/news-snezhnaya.jpg" alt="Обновление Снежной">
+              </div>
+              <div class="news-body">
+                <span class="news-meta">✦ 29 ноября 2026 · Сюжет</span>
+                <h3>Северные врата открыты: разбор новой сюжетной главы в Снежной</h3>
+                <p>
+                  Ключевые локации Заполярного дворца, новые задания Архонтов, скрытые книги лора
+                  и карта точек телепортации северных земель.
+                </p>
+                <span class="news-link">Читать разбор полностью →</span>
+              </div>
+            </a>
+
+            <a href="post.html?id=news-mitya" class="news-card">
+              <div class="news-cover">
+                <span class="cover-tag tag-mint">Гайды</span>
+                <img src="images/news-mitya.jpg" alt="Гайд на Митю">
+              </div>
+              <div class="news-body">
+                <span class="news-meta">✦ 06 декабря 2026 · Сборки</span>
+                <h3>Актуальные отряды и ротации для Мити</h3>
+                <p>Лучшие сочетания артефактов и саппортов.</p>
+                <span class="news-link">Открыть гайд →</span>
+              </div>
+            </a>
+
+            <a href="post.html?id=news-mondstadt" class="news-card">
+              <div class="news-cover">
+                <span class="cover-tag tag-gold">Событие</span>
+                <img src="images/news-event1.jpg" alt="Фестиваль 7.3">
+              </div>
+              <div class="news-body">
+                <span class="news-meta">✦ 24 ноября 2026 · Ивенты</span>
+                <h3>Фестиваль в Мондштадте: расписание и награды</h3>
+                <p>Как быстро закрыть все испытания и забрать максимум Камней Истока.</p>
+                <span class="news-link">Читать подробнее →</span>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- 2. Герой в фокусе -->
+        <section class="fantasy-card">
+          <div class="block-header">
+            <h2><span class="ornament">❖</span> Герой в фокусе</h2>
+            <a href="characters.html" class="block-more">Вся галерея →</a>
+          </div>
+
+          <div class="spotlight-card">
+            <div class="spotlight-art">
+              <img src="images/Alhaitham_Icon.webp" alt="Аль-Хайтам">
+            </div>
+            <div class="spotlight-info">
+              <span class="eyebrow">🌿 Дендро · ★★★★★ · Сумеру</span>
+              <h3>Аль-Хайтам — Секретарь Академии</h3>
+              <p>
+                Один из сильнейших Дендро-дамагеров: стабильный урон через Зеркала света,
+                отличная синергия с Электро и Гидро и гибкий выбор оружия.
+              </p>
+              <div class="spotlight-tags">
+                <span>Сет: Позолоченные сны</span>
+                <span>Оружие: Свет лиственного разреза</span>
+                <span>Роль: Основной урон</span>
+              </div>
+              <a href="character.html?id=alhaitham" class="btn btn-primary">Открыть полную карточку →</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Атлас всех 8 регионов -->
+        <section class="fantasy-card">
+          <div class="block-header">
+            <h2><span class="ornament">✦</span> Атлас регионов Тейвата</h2>
+            <a href="regions.html" class="block-more">Открыть Снежную →</a>
+          </div>
+
+          <div class="regions-showcase">
+            <a href="regions.html" class="region-mini-card reg-snezhnaya">
+              <span class="reg-badge">❄ Крио</span>
+              <h3>Снежная</h3>
+              <p>Вечная зима и хрустальные вершины.</p>
+            </a>
+            <a href="region-nodkrai.html" class="region-mini-card reg-nodkrai">
+              <span class="reg-badge">🌙 Луна</span>
+              <h3>Нод-Край</h3>
+              <p>Тайны Полой Луны и рубеж севера.</p>
+            </a>
+            <a href="region-natlan.html" class="region-mini-card reg-natlan">
+              <span class="reg-badge">🔥 Пиро</span>
+              <h3>Натлан</h3>
+              <p>Шесть племён, заврианы и флогистон.</p>
+            </a>
+            <a href="region-fontaine.html" class="region-mini-card reg-fontaine">
+              <span class="reg-badge">💧 Гидро</span>
+              <h3>Фонтейн</h3>
+              <p>Опера, механизмы и подводный мир.</p>
+            </a>
+            <a href="region-sumeru.html" class="region-mini-card reg-sumeru">
+              <span class="reg-badge">🌿 Дендро</span>
+              <h3>Сумеру</h3>
+              <p>Академия, тропики и древняя пустыня.</p>
+            </a>
+            <a href="region-inazuma.html" class="region-mini-card reg-inazuma">
+              <span class="reg-badge">🌸 Электро</span>
+              <h3>Инадзума</h3>
+              <p>Архипелаг сакуры и поиски Вечности.</p>
+            </a>
+            <a href="region-liyue.html" class="region-mini-card reg-liyue">
+              <span class="reg-badge">🏮 Гео</span>
+              <h3>Ли Юэ</h3>
+              <p>Гавань контрактов и небесные фонари.</p>
+            </a>
+            <a href="region-mondstadt.html" class="region-mini-card reg-mondstadt">
+              <span class="reg-badge">🍃 Анемо</span>
+              <h3>Мондштадт</h3>
+              <p>Город свободы, бардов и одуванчиков.</p>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <!-- ПРАВАЯ БОКОВАЯ КОЛОНКА (все карточки ведут на посты) -->
+      <aside class="home-side-col">
+        <section class="fantasy-card sidebar-widget">
+          <div class="block-header">
+            <h2><span class="ornament">❄</span> Актуально в игре</h2>
+          </div>
+
+          <a href="post.html?id=news-snezhnaya" class="event-item">
+            <div class="event-top">
+              <strong>Глава Снежной</strong>
+              <span class="event-status">Идёт</span>
+            </div>
+            <h3>Сюжетный квест и молитвы</h3>
+            <p>Открыты новые подземелья артефактов.</p>
+          </a>
+
+          <a href="post.html?id=event-abyss" class="event-item">
+            <div class="event-top">
+              <strong>Витая Бездна</strong>
+              <span class="event-status soon">Скоро сброс</span>
+            </div>
+            <h3>Новые благословения</h3>
+            <p>Бонусы к звёздным реакциям.</p>
+          </a>
+
+          <a href="post.html?id=event-theater" class="event-item">
+            <div class="event-top">
+              <strong>Театр Воображариум</strong>
+              <span class="event-status">Сезон</span>
+            </div>
+            <h3>Доступные стихии</h3>
+            <p>Гео, Гидро и Электро персонажи в новом представлении.</p>
+          </a>
+        </section>
+
+        <section class="fantasy-card sidebar-widget">
+          <div class="block-header">
+            <h2><span class="ornament">✉</span> Обсуждения</h2>
+            <a href="forum.html" class="block-more">Форум →</a>
+          </div>
+
+          <div class="discussion-list" id="home-discussions">
+            <a href="post.html?id=post-mitya-team" class="discussion-row" data-post-id="post-mitya-team">
+              <span class="disc-avatar">L</span>
+              <div class="disc-info">
+                <h3>Кого лучше поставить к Мите без Валерия</h3>
+                <span class="disc-meta">Lumin · обсудить →</span>
+              </div>
+            </a>
+            <a href="post.html?id=post-dottore" class="discussion-row" data-post-id="post-dottore">
+              <span class="disc-avatar">М</span>
+              <div class="disc-info">
+                <h3>Теории о Дотторе</h3>
+                <span class="disc-meta">Мил&amp;Нежен · обсудить →</span>
+              </div>
+            </a>
+            <a href="post.html?id=post-best-region" class="discussion-row" data-post-id="post-best-region">
+              <span class="disc-avatar">M</span>
+              <div class="disc-info">
+                <h3>Какой регион для вас самый атмосферный?</h3>
+                <span class="disc-meta">Mona · обсудить →</span>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <section class="fantasy-card sidebar-widget">
+          <div class="block-header">
+            <h2><span class="ornament">✦</span> О проекте</h2>
+          </div>
+
+          <p class="about-text">
+            <strong>Ad Astra</strong> — некоммерческий фан-портал в духе Гильдии искателей:
+            справочник персонажей, атлас регионов, сборки и обсуждения игроков.
+          </p>
+
+          <div class="about-stats">
+            <div class="about-stat"><strong>8</strong><span>регионов</span></div>
+            <div class="about-stat"><strong>7</strong><span>стихий</span></div>
+            <div class="about-stat"><strong>2</strong><span>темы</span></div>
+          </div>
+
+          <a href="profile.html" class="btn btn-soft" style="width: 100%;">Личный кабинет →</a>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    ✦ Ad Astra · К звёздам и безднам — фанатский информационный ресурс по вселенной Genshin Impact ✦
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

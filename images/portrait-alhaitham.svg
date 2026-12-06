@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340">
+  <defs>
+    <linearGradient id="g_АХ" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e2f6eb"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="340" rx="20" fill="url(#g_АХ)"/>
+  <circle cx="150" cy="145" r="95" fill="#6ec480" opacity="0.16"/>
+  <circle cx="150" cy="145" r="72" fill="none" stroke="#6ec480" stroke-width="1.5" stroke-dasharray="5 6" opacity="0.6"/>
+  <circle cx="150" cy="126" r="38" fill="#ffffff" stroke="#6ec480" stroke-width="2.5"/>
+  <path d="M92 238 C98 188 124 172 150 172 C176 172 202 188 208 238 Z" fill="#6ec480" opacity="0.72"/>
+  <text x="150" y="135" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="24" fill="#6ec480">АХ</text>
+  <text x="150" y="295" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#6b768c">✦ Дендро ✦</text>
+</svg>

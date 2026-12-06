@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760">
+  <defs>
+    <radialGradient id="auraD" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#b7ebd0" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#dcf6e7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#dcf6e7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cloak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#64b88a"/>
+      <stop offset="100%" stop-color="#488d77"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8e4e3"/>
+      <stop offset="100%" stop-color="#a8c7be"/>
+    </linearGradient>
+  </defs>
+  <circle cx="300" cy="350" r="275" fill="url(#auraD)"/>
+  <g fill="#87d4a6" opacity="0.65">
+    <polygon points="120,250 142,210 164,250 142,290"/>
+    <polygon points="465,190 482,160 499,190 482,220"/>
+    <polygon points="480,460 502,425 524,460 502,495"/>
+    <polygon points="95,490 110,465 125,490 110,515"/>
+  </g>
+  <circle cx="300" cy="340" r="215" fill="none" stroke="#8ad4ab" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.7"/>
+  <g transform="translate(0, 20)">
+    <path d="M225 275 Q175 430 145 640 L275 610 L300 660 L455 620 Q420 430 375 275 Z" fill="url(#cloak)" opacity="0.9"/>
+    <path d="M250 285 L350 285 L370 590 L230 590 Z" fill="#2f484b" opacity="0.88"/>
+    <path d="M275 285 L300 370 L325 285" fill="none" stroke="#ecd18c" stroke-width="4"/>
+    <circle cx="300" cy="340" r="14" fill="#7be0a7" stroke="#f7e7b4" stroke-width="3"/>
+    <rect x="286" y="232" width="28" height="40" rx="12" fill="#f7e4d9"/>
+    <ellipse cx="300" cy="195" rx="44" ry="50" fill="#f9eae0"/>
+    <path d="M250 198 C246 135 282 115 316 120 C355 126 360 175 348 215 C340 185 322 162 298 160 C276 160 264 180 250 198 Z" fill="url(#hair)"/>
+    <rect x="247" y="182" width="12" height="28" rx="6" fill="#5da688"/>
+    <rect x="341" y="182" width="12" height="28" rx="6" fill="#5da688"/>
+  </g>
+  <rect x="190" y="688" width="220" height="36" rx="18" fill="#ffffff" opacity="0.88"/>
+  <text x="300" y="711" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#467a5f">✦ Место для PNG-арта героя ✦</text>
+</svg>
